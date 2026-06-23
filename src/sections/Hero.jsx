@@ -1,4 +1,4 @@
 
 export const Hero = () => {
-    return <section>Hassan</section>
+    return <section></section>
 };
