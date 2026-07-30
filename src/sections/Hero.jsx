@@ -1,5 +1,6 @@
 import {Button} from '@/components/Button'
 import { ArrowRight } from 'lucide-react';
+import { AnimatedBorderButton } from '../components/AnimatedBorderButton';
 export const Hero = () => {
   return (
     <section className="relative min-h-screen flex items-center overflow-hidden">
@@ -57,11 +58,7 @@ export const Hero = () => {
                 {/* CTAs */}
                 <div>
                   <Button size="lg">Contact Me <ArrowRight className="w-5 h-5" /></Button>
-                  <button>
-                    {/* Animated SVG Border */}
-
-                    
-                  </button>
+                  <AnimatedBorderButton />
                 </div>
             </div>
             {/* Right Column - Text Content  */}
