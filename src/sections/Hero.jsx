@@ -71,20 +71,33 @@ export const Hero = () => {
             </div>
 
             {/* Social Links */}
-            <div>
-              <span>Follow: </span>
+            <div className="flex items-center gap-4 animate-fade-in animation-delay-400">
+              <span className="text-sm text-muted-foreground">Follow me: </span>
                 {[
                   { icon: FaGithub, href: "https://github.com/hassanlashkarwala" },
                   { icon: FaLinkedin, href: "https://www.linkedin.com/in/muhammadhassan-co/" },
                   { icon: FaTwitter, href: "https://x.com/code_withhassan" },
                 ].map((social, ind) =>(
-                  <a key={ind} href={social.href} target="_blank">
-                    {<social.icon />}
+                  <a key={ind} href={social.href} className="p-2 rounded-full glass hover:bg-primary/10 hover:text-primary transition-all duration-300" target="_blank">
+                    {<social.icon className="w-5 h-5" />}
                   </a>
                 ))}
             </div>
           </div>
-          {/* Right Column - Text Content  */}
+          {/* Right Column - Profile Image  */}
+          <div className="relative animate-fade-in animation-delay-300">
+            {/* profile Image */}
+            <div className="relative max-w-md mx-auto">
+              <div
+               className="absolute inset-0 rounded-3xl bg-gradient-to-br from-primary/30 via-transparent to-primary/10 blur-2xl animate-pulse" 
+              />
+              <div className="relative glass runded-3xl p-2 glow-border">
+                <img src="/public/hero-profile.png" alt="Hassan Raza" className="w-full `aspect-[4/5]` object-cover rounded-2xl" />
+
+                {/* Floation Badge */}
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
