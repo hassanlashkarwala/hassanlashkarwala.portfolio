@@ -10,7 +10,7 @@ const navLinks = [
 ];
 
 export const Navbar = () => {
-  const [isMobileMenuOpen, setIsMobileMenuOption] = useState(false);
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
 
    useEffect(() => {
