@@ -11,35 +11,44 @@ const highlights = [
     icon: Rocket,
     title: "Performace",
     description:
-    "Optimizing for speed and delivering lightning-fast user experiences."
+      "Optimizing for speed and delivering lightning-fast user experiences.",
   },
   {
     icon: Users,
     title: "Collaboration",
-    description:
-    "Working closely with teams to bring ideas to life."
+    description: "Working closely with teams to bring ideas to life.",
   },
   {
     icon: Lightbulb,
     title: "Innovation",
-    description: "Staying ahead with the latest tehnologies and best practices."
-  }
-  
+    description:
+      "Staying ahead with the latest tehnologies and best practices.",
+  },
 ];
 
 export const About = () => {
-  return(
-     <section id="about" className="py-32 relative overflow-hidden">
-    <div>
-      <div>
-        {/* Left Column */}
-        <div>
-          <span>About Me</span>
-        </div>
+  return (
+    <section id="about" className="py-32 relative overflow-hidden">
+      <div className="container mx-auto px-6 relative z-10">
+        <div className="grid lg:grid-cols-2 gap-16 items-center">
+          {/* Left Column */}
+          <div className="space-y-8">
+            <div className="animate-fade-in">
+            <span className="text-secondary-foreground text-sm font-medium tracking-wider uppercase">About Me</span>
+          </div>
 
-        <h2>Building the future, <span>one component at a time.</span></h2>
+          <h2 className="text-4xl md:text-5xl font-bold leading-tight animate-fade-in animation-delay-100 text-secondary-foreground">
+            Building the future, <span className="font-serif italic font-normal text-white"> one component at a time.</span>
+          </h2>
+
+          <div className="space-y-4 text-muted-foreground animate-fade-in animation-delay-200">
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Excepturi aut hic sequi, et quaerat totam dignissimos tempore quos facilis quisquam aliquid, in est omnis accusamus dolorum dolores impedit accusantium voluptates?</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Cum, unde odio commodi delectus numquam a natus reprehenderit ipsam, sequi quibusdam debitis iusto repudiandae, quasi sunt.</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil nobis accusamus suscipit blanditiis incidunt doloribus pariatur aliquam voluptatem possimus rem?</p>
+          </div>
+        </div>
+        </div>
       </div>
-    </div>
-  </section>
-  )
+    </section>
+  );
 };
