@@ -46,6 +46,12 @@ export const About = () => {
             <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Cum, unde odio commodi delectus numquam a natus reprehenderit ipsam, sequi quibusdam debitis iusto repudiandae, quasi sunt.</p>
             <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil nobis accusamus suscipit blanditiis incidunt doloribus pariatur aliquam voluptatem possimus rem?</p>
           </div>
+
+          <div className="glass rounded-2xl p-6 glow-border animate-fade-in animation-delay-300">
+            <p className="text-xl font-medium italic text-foreground">
+              "My mission is to create digital experiences that are not just functional but truly delightful products that users love to use and developers love to maintain."
+            </p>
+          </div>
         </div>
         </div>
       </div>
