@@ -1,5 +1,5 @@
 import { Button } from "@/components/Button";
-import { ArrowRight, ChevronDown } from "lucide-react";
+import { ArrowRight, ChevronDown, Download } from "lucide-react";
 import { FaGithub, FaTwitter, FaLinkedin } from "react-icons/fa6";
 import { AnimatedBorderButton } from "../components/AnimatedBorderButton";
 
@@ -24,11 +24,11 @@ export const Hero = () => {
       {/* Bg */}
       <div className="absolute inset-0">
         <img
-          src="/public/hero-bg.PNG"
+          src="/hero-bg.PNG"
           alt="Hero Image"
           className="w-full h-full object-cover opacity-40"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-background/20 to-background via-background/80"></div>
+        <div className="absolute inset-0 `bg-gradient-to-b` from-background/20 to-background via-background/80"></div>
       </div>
 
       {/* Green Dots */}
@@ -82,7 +82,9 @@ export const Hero = () => {
               <Button size="lg">
                 Contact Me <ArrowRight className="w-5 h-5" />
               </Button>
-              <AnimatedBorderButton />
+              <AnimatedBorderButton>
+                <Download className="w-5 h-5" />
+                Download CV</AnimatedBorderButton>
             </div>
 
             {/* Social Links */}
@@ -114,7 +116,7 @@ export const Hero = () => {
           <div className="relative animate-fade-in animation-delay-300">
             {/* profile Image */}
             <div className="relative max-w-md mx-auto">
-              <div className="absolute inset-0 rounded-3xl bg-gradient-to-br from-primary/30 via-transparent to-primary/10 blur-2xl animate-pulse" />
+              <div className="absolute inset-0 rounded-3xl `bg-gradient-to-br` from-primary/30 via-transparent to-primary/10 blur-2xl animate-pulse" />
               <div className="relative glass runded-3xl p-2 glow-border">
                 <img
                   src="/public/hero-profile.png"
@@ -151,7 +153,7 @@ export const Hero = () => {
           <div className="relative overflow-hidden">
             <div className="flex animate-marque">
               {[...skills, ...skills].map((skill, ind) => (
-                <div key={ind} className="flex-shrink-0 px-8 py-3">
+                <div key={ind} className="`flex-shrink-0` px-8 py-3">
                   <span className="text-xl font-semibold text-muted-foreground/50 hover:text-muted-foreground transition-colors">
                     {skill}
                   </span>
