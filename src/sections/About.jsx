@@ -42,9 +42,9 @@ export const About = () => {
           </h2>
 
           <div className="space-y-4 text-muted-foreground animate-fade-in animation-delay-200">
-            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Excepturi aut hic sequi, et quaerat totam dignissimos tempore quos facilis quisquam aliquid, in est omnis accusamus dolorum dolores impedit accusantium voluptates?</p>
-            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Cum, unde odio commodi delectus numquam a natus reprehenderit ipsam, sequi quibusdam debitis iusto repudiandae, quasi sunt.</p>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil nobis accusamus suscipit blanditiis incidunt doloribus pariatur aliquam voluptatem possimus rem?</p>
+            <p>I'm Hassan Raza, a passionate MERNStack Developer and Web & App Development Trainer with hands-on experience in building modern web applications.Currently, I'm working as a Modern Web & App Development Trainer at Saylani Mass IT Training (SMIT), where I mentor 250+ aspiring developers through practical coding sessions, project-based learning, and technical guidance.</p>
+            <p>I've also collaborated with ZEGOCLOUD and VideoSDK on paid technical projects, developing React.js applications focused on real-time communication and AI-powered voice experiences.</p>
+            <p>When I'm not coding, I enjoy solving problems, sharing knowledge, exploring new technologies, and building impactful digital products.</p>
           </div>
 
           <div className="glass rounded-2xl p-6 glow-border animate-fade-in animation-delay-300">
