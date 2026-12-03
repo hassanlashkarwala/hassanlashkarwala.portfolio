@@ -1,5 +1,5 @@
 import { Button } from "@/components/Button";
-import { ArrowRight, ChevronDown, Download } from "lucide-react";
+import { ArrowRight, Download } from "lucide-react";
 import { FaGithub, FaTwitter, FaLinkedin } from "react-icons/fa6";
 import { AnimatedBorderButton } from "../components/AnimatedBorderButton";
 
@@ -24,7 +24,7 @@ export const Hero = () => {
       {/* Bg */}
       <div className="absolute inset-0">
         <img
-          src="/hero-bg.PNG"
+          src="/hero-bg.png"
           alt="Hero Image"
           className="w-full h-full object-cover opacity-40"
         />
