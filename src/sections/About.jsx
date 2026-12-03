@@ -3,26 +3,26 @@ import { Code2, Lightbulb, Rocket, Users } from "lucide-react";
 const highlights = [
   {
     icon: Code2,
-    title: "Clean Code",
+    title: "Development",
     description:
-      "Writing maintainable, scalable code that stands the test of time.",
+      "Building responsive modern web applications with clean and maintainable code.",
   },
   {
     icon: Rocket,
-    title: "Performace",
+    title: "Teaching",
     description:
-      "Optimizing for speed and delivering lightning-fast user experiences.",
+      "Simplifying complex concepts and helping aspiring developers build practical skills.",
   },
   {
     icon: Users,
     title: "Collaboration",
-    description: "Working closely with teams to bring ideas to life.",
+    description: "Working with teams and clients to turn ideas into meaningful digital solutions.",
   },
   {
     icon: Lightbulb,
-    title: "Innovation",
+    title: "Continuous Learning",
     description:
-      "Staying ahead with the latest tehnologies and best practices.",
+      "Exploring modern technologies and continuously improving development skills.",
   },
 ];
 
@@ -42,14 +42,14 @@ export const About = () => {
           </h2>
 
           <div className="space-y-4 text-muted-foreground animate-fade-in animation-delay-200">
-            <p>I'm Hassan Raza, a passionate MERNStack Developer and Web & App Development Trainer with hands-on experience in building modern web applications.Currently, I'm working as a Modern Web & App Development Trainer at Saylani Mass IT Training (SMIT), where I mentor 250+ aspiring developers through practical coding sessions, project-based learning, and technical guidance.</p>
-            <p>I've also collaborated with ZEGOCLOUD and VideoSDK on paid technical projects, developing React.js applications focused on real-time communication and AI-powered voice experiences.</p>
-            <p>When I'm not coding, I enjoy solving problems, sharing knowledge, exploring new technologies, and building impactful digital products.</p>
+            <p>I'm Hassan Raza a web development instructor and mernstack developer passionate about building modern web applications and sharing knowledge with aspiring developers. Currently I teach modern web & app development at Saylani Mass IT Training (SMIT) where I guide students through practical coding sessions hands on projects and real world web development concepts.</p>
+            <p>Alongside teaching I've collaborated with ZEGOCLOUD and VideoSDK on technical projects and developer-focused tutorials working with modern web technologies and React.js integrations.</p>
+            <p>I believe in continuous learning, writing clean code, solving real world problems and helping others grow in the ever evolving world of technology.</p>
           </div>
 
           <div className="glass rounded-2xl p-6 glow-border animate-fade-in animation-delay-300">
             <p className="text-xl font-medium italic text-foreground">
-              "My mission is to create digital experiences that are not just functional but truly delightful products that users love to use and developers love to maintain."
+              "My goal is to build meaningful digital experiences, share knowledge and inspire the next generation of developers"
             </p>
           </div>
         </div>

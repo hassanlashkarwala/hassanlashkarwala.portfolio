@@ -55,25 +55,23 @@ export const Hero = () => {
             <div className="animate-fade-in">
               <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass text-sm text-primary">
                 <span className="w-2 h-2 bg-primary rounded-full animate-pulse" />
-                Software Engineer • Web Development Trainer
+                Web Development Instructor • React Specialist
               </span>
             </div>
 
             {/* Headline */}
             <div className="space-y-4">
               <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold leading-tight animate-fade-in animation-delay-100">
-                Crafting <span className="text-primary glow-text">digital</span>
+                Building  <span className="text-primary glow-text">web</span>
                 <br />
-                experiences with
+                experiences ins
                 <br />
                 <span className="font-serif italic font-normal text-white">
-                  precision
+                  -piring developers
                 </span>
               </h1>
               <p className="text-lg text-muted-foreground max-w-lg animate-fade-in animation-delay-200">
-                Hi, I'm Hassan raza - a software engineer specializing in React,
-                Next.js, and TypeScript. I build scalable, performant web
-                applications that users love.
+                Hi, I'm Hassan Raza a web development instructor and mernstack developer passionate about building modern web experiences and helping aspiring developers turn their ideas into reality.
               </p>
             </div>
 

@@ -1,36 +1,36 @@
 const experiences = [
   {
-    period: "2022 - Present",
-    role: "Senior Frontend Engineer",
-    company: "Tech Innovators Inc.",
-    description: "Leading architecture for a suite of fintech products.",
-    technology: ["React", "TypeScript", "Next.js", "GraphQL"],
+    period: "2026 - Present",
+    role: "Modern Web & App Development Trainer",
+    company: "Saylani Mass IT Training (SMIT)",
+    description: "Mentoring 250+ aspiring developers through practical coding sessions.",
+    technology: [ "JavaScript", "Firebase", "React", "TypeScript", "Express.js", "Node.js", "Mongo db"],
+    current: true
+  },
+  {
+    period: "2026 - Present",
+    role: "Web Development Instructor",
+    company: "MAK SKills (MAK Collegiate)",
+    description: "Helping students understand modern web technologies",
+    technology: ["HTML", "CSS", "JavaScript", "React", "Node.js", "Mongo db"],
     current: true
   },
    {
-    period: "2022 - Present",
-    role: "Senior Frontend Engineer",
-    company: "Tech Innovators Inc.",
-    description: "Leading architecture for a suite of fintech products.",
-    technology: ["React", "TypeScript", "Next.js", "GraphQL"],
-    current: true
+    period: "2025 - 2026",
+    role: "Web & App Development Teacher Assistant",
+    company: "Saylani Mass IT Training (SMIT)",
+    description: "Assisted instructors during practical coding sessions.",
+    technology: ["JavaScript", "React", "TypeScript", "Express.js"],
+    current: false
   },
    {
-    period: "2022 - Present",
-    role: "Senior Frontend Engineer",
-    company: "Tech Innovators Inc.",
-    description: "Leading architecture for a suite of fintech products.",
-    technology: ["React", "TypeScript", "Next.js", "GraphQL"],
-    current: true
-  },
-   {
-    period: "2022 - Present",
-    role: "Senior Frontend Engineer",
-    company: "Tech Innovators Inc.",
-    description: "Leading architecture for a suite of fintech products.",
-    technology: ["React", "TypeScript", "Next.js", "GraphQL"],
-    current: true
-  },
+    period: "2023 - 2024",
+    role: "Team Leader - Sales & Design Department",
+    company: "Arteves Innovators",
+    description: "Developed leadership, communication and client management skills.",
+    technology: ["Client Handling"],
+    current: false
+  }
 ]  
 
 export const Experience = () => {
@@ -44,7 +44,7 @@ export const Experience = () => {
         <h2 className="text-4xl md:text-5xl font-bold mt-4 mb-6 animate-fade-in animation-delay-100 text-secondary-foreground">Experience that <span className="font-serif italic font-normal text-white"> speaks volumes.</span></h2>
 
         <p className="text-muted-foreground animate-fade-in animation-delay-200">
-          A timeline of my professional growth, from curious beginner to senior engineer leading teams and building products at scale.
+          A journey of continuous learning, leadership, teaching, and building meaningful digital experiences.
         </p>
       </div>
 

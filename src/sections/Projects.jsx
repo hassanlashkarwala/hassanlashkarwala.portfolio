@@ -4,38 +4,38 @@ import { AnimatedBorderButton } from "../components/AnimatedBorderButton";
 
 const projects = [
   {
-    title: "Fintech Dashboard",
+    title: "Vinaudits.com",
     description:
-      "A comprehensive financial analytics platform with real-time data visualization, portfolio management",
+      "A professional client website built with a modern and responsive user experience",
     image: "/projects/project-1.png",
-    tags: ["React", "TypeScript", "NodeJS"],
+    tags: ["React", "JavaScript", "Firebase"],
     link: "#",
     github: "#",
   },
   {
-    title: "AI Writing Assistant",
+    title: "ZEGOCLOUD Live Streaming",
     description:
-      "An intelligent writing tool powered by GPT-4, helping users create",
-    image: "/projects/project-2.png",
-    tags: ["React", "TypeScript", "NodeJS"],
+      "A real-time live streaming application powered by ZEGOCLOUD",
+    image: "/projects/project-2.jpg",
+    tags: ["React", "JavaScript", "Zegocloud Api"],
     link: "#",
     github: "#",
   },
   {
-    title: "AI Writing Assistant",
+    title: "Animated Website",
     description:
-      "An intelligent writing tool powered by GPT-4, helping users create",
-    image: "/projects/project-3.png",
-    tags: ["React", "TypeScript", "NodeJS"],
+      "A creative web experience featuring interactive animations and modern UI.",
+    image: "/projects/project-3.jpg",
+    tags: ["Html", "JavaScript", "Css"],
     link: "#",
     github: "#",
   },
   {
-    title: "AI Writing Assistant",
+    title: "AI Voice Agent",
     description:
-      "An intelligent writing tool powered by GPT-4, helping users create",
-    image: "/projects/project-4.png",
-    tags: ["React", "TypeScript", "NodeJS"],
+      "An AI-powered voice agent integrated with VideoSDK for real-time communication.",
+    image: "/projects/project-4.jpg",
+    tags: ["React", "JavaScript", "NodeJS"],
     link: "#",
     github: "#",
   },
