@@ -8,7 +8,7 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/Button";
 import { useState } from "react";
-// import emailjs from "@emailjs/browser";
+import emailjs from "@emailjs/browser";
 
 const contactInfo = [
   {
@@ -253,5 +253,3 @@ export const Contact = () => {
     </section>
   );
 };
-
-// 2: 26 
